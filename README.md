@@ -4,6 +4,11 @@
 
 [Watch guide tutorial](https://drive.google.com/file/d/1OuVqrdjeXMTiJWxMAAC4yANnt0_oB7P_/view?usp=drivesdk)
 
+## Download
+
+[Download the latest APK](../../releases/latest) — open the latest
+release and download the `.apk` file under Assets.
+
 
 > **Not for commercial launching. Do not upload to the Play Store.**
 
@@ -29,16 +34,19 @@ command runs, and your original text is kept if it fails or is cancelled.
 
 ## Setup
 
-1. Install the APK (build it below, or use a release APK if provided).
+1. [Download the latest APK](../../releases/latest) and install it
+   (or build it yourself below).
 2. Get a free Gemini API key from
    [Google AI Studio](https://aistudio.google.com/apikey) — the app has a
    direct link and an in-app guide for this.
 3. Open Spark Key, paste your key, and pick a model from the dropdown
    under the Gemini API key section.
 4. Enable the Accessibility service: Settings → Accessibility →
-   Installed apps → Spark Key → turn ON. (For sideloaded apps Android may
-   require Settings → Apps → Spark Key → ⋮ → Allow restricted settings
-   first.)
+   Installed apps → Spark Key → turn ON. For sideloaded apps Android may
+   block this as a restricted setting. Note: until you first try to turn
+   on Accessibility, the "Allow restricted settings" option does not
+   appear. After that first attempt, go to Settings → Apps → Spark Key →
+   ⋮ → Allow restricted settings, then turn Accessibility ON.
 5. Type in any app: `your text here @fix` — no Run button, commands are
    detected automatically.
 
