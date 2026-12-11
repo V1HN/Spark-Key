@@ -60,3 +60,7 @@ private on-device database. Anyone with your unlocked phone could still
 misuse a saved key, so use a free-tier key you can revoke.
 
 Updates and feedback: https://github.com/V1HN
+
+## Guide Tutorial
+
+[Watch guide tutorial](https://drive.google.com/file/d/1OuVqrdjeXMTiJWxMAAC4yANnt0_oB7P_/view?usp=drivesdk)
