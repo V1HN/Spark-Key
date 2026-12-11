@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Battery: text-changed only. Window-content/focused events fire
+     constantly in every app and were the main drain; a command can only
+     appear when text changes, so they are not needed. No interactive-
+     windows flag (avoids enumerating every window per event). -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeViewTextChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/service_description"
+    android:notificationTimeout="100" />

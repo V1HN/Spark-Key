@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Spark Key</string>
+    <string name="service_name">Spark Key commands</string>
+    <string name="service_description">Watches editable text fields for a trailing @command you type (for example @fix), sends that text to your configured AI provider with your own API key, and replaces it in place. Password, OTP and payment fields are ignored.</string>
+</resources>
