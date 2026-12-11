@@ -1,5 +1,10 @@
 # Spark Key
 
+## Guide Tutorial
+
+[Watch guide tutorial](https://drive.google.com/file/d/1OuVqrdjeXMTiJWxMAAC4yANnt0_oB7P_/view?usp=drivesdk)
+
+
 > **Not for commercial launching. Do not upload to the Play Store.**
 
 **Free AI keyboard alternative** — works with your existing keyboard, so
@@ -61,6 +66,3 @@ misuse a saved key, so use a free-tier key you can revoke.
 
 Updates and feedback: https://github.com/V1HN
 
-## Guide Tutorial
-
-[Watch guide tutorial](https://drive.google.com/file/d/1OuVqrdjeXMTiJWxMAAC4yANnt0_oB7P_/view?usp=drivesdk)
